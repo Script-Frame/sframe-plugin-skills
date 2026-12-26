@@ -2,8 +2,8 @@
   "manifest_version": 2,
   "id": "sframe.filmmaking",
   "name": "SFrame Filmmaking Skills",
-  "description": "Top N countdowns, wildlife and marine documentaries, 2.5D manhua motion comics for wuxia, xianxia and xuanhuan, social psychology and everyday behavior explainers, animated history with exploration, daily life, archaeology, reconstruction and comedy, continuous parallax documentaries, camera hooks for any cast, hybrid Chibi animation with vector expressions and toon-shaded 3D actors on 3D sets, hybrid puppet animation, photo-to-Chibi, reference video analysis and Remotion migration.",
-  "version": "1.0.0",
+  "description": "Top N countdowns, wildlife and marine documentaries, 2.5D manhua motion comics for wuxia, xianxia and xuanhuan, social psychology and everyday behavior explainers, animated history with exploration, daily life, archaeology, reconstruction and comedy, continuous parallax documentaries, camera hooks for any cast, hybrid Chibi animation with vector expressions and toon-shaded 3D actors on 3D sets, hybrid puppet animation, photo-to-Chibi and Remotion migration.",
+  "version": "1.0.1",
   "kind": "skills_pack",
   "api_version": 1,
   "repository": "https://github.com/Script-Frame/sframe-plugin-skills",
@@ -74,12 +74,6 @@
       "name": "sframe-remotion-migration",
       "kind": "skill",
       "entry": "plugins/sframe-remotion-migration/SKILL.md"
-    },
-    {
-      "id": "278",
-      "name": "sframe-reverse-video",
-      "kind": "skill",
-      "entry": "plugins/sframe-reverse-video/SKILL.md"
     },
     {
       "id": "279",

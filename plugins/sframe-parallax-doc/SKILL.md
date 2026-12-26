@@ -9,7 +9,7 @@ Treat the film as one camera discovering evidence. Let a detail lead the viewer 
 
 ## Route the request
 
-- For planning or analysis, deliver the requested breakdown and stop at that stage. For a supplied reference compare successive frames around joins. Distinguish observations from inferred techniques. Use an enabled sframe-reverse-video skill for deeper analysis.
+- For planning or analysis, deliver the requested breakdown and stop at that stage. For a supplied reference compare successive frames around joins. Distinguish observations from inferred techniques. Resolve the enabled REA skill with `sframe skills path sframe-reverse-video --json` for deeper analysis.
 - For production run `sframe skills list --json` and resolve `sframe skills path <name> --json` for comp, sframe-film, sframe-filmmaking and sframe-cli. Follow their current contracts. Use sframe-edit for a live project and sframe-dubbing for dialogue.
 - If combining with a camera hook, start close, pull back to reveal context and pass through a meaningful opening. Replace abrupt reaction cuts with a focus change or a foreground pass.
 - For narrative work present the current script, retention review, factual sources and proposed visual evidence for explicit approval before production. Attribute disputed claims. Label reconstructions and never present generated illustrations as archival evidence.

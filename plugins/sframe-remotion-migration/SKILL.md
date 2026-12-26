@@ -7,7 +7,7 @@ When delivering a Comp, read the system `comp` skill via `sframe skills path com
 
 # Migrate Remotion to SFrame
 
-Deliver the migrated Remotion composition as validated SFrame Comp Clips in an editable project with `project.json` and local media. Resolve the system Comp contract with `sframe skills path comp --json`. Use one Comp for the composition unless the user needs separately editable scenes or shots. For a rendered video without source code, use [sframe-reverse-video](../sframe-reverse-video/SKILL.md).
+Deliver the migrated Remotion composition as validated SFrame Comp Clips in an editable project with `project.json` and local media. Resolve the system Comp contract with `sframe skills path comp --json`. Use one Comp for the composition unless the user needs separately editable scenes or shots. For a rendered video without source code, use the enabled REA skill via `sframe skills path sframe-reverse-video --json`.
 
 1. Identify the requested composition, effective props, dimensions, FPS, and frame count. Inspect the source entry point, lockfile, assets, fonts, and any metadata calculated from props. Use the source project's pinned render command or a supplied reference made with the same props. Prepare fixtures outside the source tree when possible.
 2. Map scene and clip boundaries, overlaps, layer order, media trims, and audio cues in source frames. Follow the [Remotion mapping](references/remotion-mapping.md). Resolve the system `comp` and `sframe-media` skills with `sframe skills path <name> --json`.
